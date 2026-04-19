@@ -1,0 +1,8 @@
+[package]
+name = "gpu"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+tokio = { version = "1.52.1", features = ["macros", "rt-multi-thread"] }
+wgpu = "29.0.1"
